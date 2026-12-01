@@ -36,7 +36,7 @@ https://edge.essastream.com/telemilenio/playlist.m3u8
 #EXTINF:-1 tvg-id="teleantillas.do@SD" tvg-logo="https://i.imgur.com/G1pJZkC.png" group-title="DOMINICANOS",TELEANTILLAS
 https://hls.tvabierta.net/hls/010.m3u8
 #EXTINF:-1 tvg-id="telesistema11.do@SD" tvg-logo="https://i.postimg.cc/wTdj8WJx/TELESISTEMA.jpg" group-title="DOMINICANOS",TELESISTEMA 11
-https://hls.tvabierta.net/hls/011.m3u8
+https://ca.tvabierta.net/native/f87298e2-cdb0-4867-ba2e-54dd6c0d70c1_output_0.m3u8
 #EXTINF:-1 tvg-id="cdndeportes.do@SD" tvg-logo="https://i.postimg.cc/qqbHm7md/CDN-DEPORTES.jpg" group-title="DOMINICANOS",CDN DEPORTES
 https://hls.tvabierta.net/hls/036.m3u8
 #EXTINF:-1 tvg-id="antena7.do@SD" tvg-logo="https://i.postimg.cc/pXjLGr1x/ANTENA-LATINA.png" group-title="DOMINICANOS",ANTENA 7
